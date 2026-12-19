@@ -8,5 +8,7 @@ public class Main {
         Teacher t = new Teacher();
         Bursar b = new Bursar();
 
+        t.viewStudent(s);
+        b.viewFees(s);
     }
 }
