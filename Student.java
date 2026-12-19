@@ -10,4 +10,12 @@ public class Student {
         grade = g;
         fees = f;
     }
+
+    public double getFees() {
+        return fees;
+    }
+
+    public String getGrade() {
+        return grade;
+    }
 }
